@@ -1,0 +1,11 @@
+{
+  "id": "md-to-pdf-converter",
+  "name": "Markdown to PDF Converter",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "一键将当前Markdown文件转换为PDF，支持右下角快捷按钮",
+  "author": "QClaw",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}

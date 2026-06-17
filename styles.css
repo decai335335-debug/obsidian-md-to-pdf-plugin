@@ -1,0 +1,42 @@
+/* Markdown to PDF Converter 样式 */
+
+/* 右下角状态栏按钮样式 */
+.md-to-pdf-status-bar-button {
+    cursor: pointer;
+    padding: 0 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.md-to-pdf-status-bar-button:hover {
+    background-color: var(--background-modifier-hover);
+}
+
+.md-to-pdf-icon {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.md-to-pdf-icon:hover {
+    transform: scale(1.1);
+}
+
+.md-to-pdf-notice {
+    background-color: var(--background-primary-alt);
+    border: 1px solid var(--interactive-accent);
+    border-radius: 6px;
+    padding: 12px;
+    margin: 8px 0;
+}
+
+.md-to-pdf-success {
+    color: var(--text-success);
+}
+
+.md-to-pdf-error {
+    color: var(--text-error);
+}
